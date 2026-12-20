@@ -12,7 +12,7 @@
 ![WebGL](https://img.shields.io/badge/WebGL-Interactive-0078D4)
 ![Status](https://img.shields.io/badge/Status-Working_Prototype-20885E)
 
-**[Explore the interactive store](https://diaziturbe.github.io/retail-digital-twin-platform/)** · [Watch the video walkthrough](https://www.youtube.com/watch?v=wC4Yr8rvEIE) · [Portfolio](https://impactomex.wixsite.com/eportfolio)
+**[Explore the interactive store](https://diaziturbe.github.io/retail-digital-twin-platform/)** · [Watch the video walkthrough](https://www.youtube.com/watch?v=wC4Yr8rvEIE) · [Source code](source/) · [Portfolio](https://impactomex.wixsite.com/eportfolio)
 
 Retail performance reports explain **what** is happening. A retail digital twin adds another dimension: **where** it is happening.
 
@@ -139,7 +139,7 @@ These are future opportunities, not functionality currently implemented in the p
 
 ## Repository structure
 
-This repository contains the deployed WebGL application and visual documentation. It is not currently the complete editable Unity project.
+This repository contains the deployed WebGL application, visual documentation and eight selected original C# components. The source collection is separate from the compiled build and is not a complete editable Unity project.
 
 ```text
 📁 Build/                  Compiled Unity WebGL application
@@ -147,11 +147,13 @@ This repository contains the deployed WebGL application and visual documentation
 📁 TemplateData/           WebGL presentation assets
 📁 assets/
    └── 📁 readme/          Documentation screenshots and diagrams
+📁 source/                 Selected Unity C# source and technical documentation
+   └── 📁 unity/           Data, navigation, visualization, UI and legacy components
 📄 index.html              WebGL application entry point
 📄 README.md               Project documentation
 ```
 
-The platform's original Unity source is maintained separately from the deployed build.
+**[Explore the Unity source components](source/README.md)** — eight original C# scripts, organized by responsibility, with a technical overview of their dependencies and relationships.
 
 ## Author
 
