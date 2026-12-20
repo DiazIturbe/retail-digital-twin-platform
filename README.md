@@ -1,328 +1,162 @@
 # Retail Digital Twin Platform
 
-### Interactive 3D Visualization & Decision Support for Retail Operations
+### Spatial decision support for retail operations and visual merchandising
 
-> Transforming operational retail data into an interactive digital twin that supports merchandising, navigation, planning, and operational decision-making.
+<p align="center">
+  <img src="https://github.com/DiazIturbe/DiazIturbe/blob/main/retail-digital-twin-hero.png?raw=true" alt="Retail environment transitioning into a digital twin" width="760">
+</p>
 
-![Retail Digital Twin Platform](assets/readme/digital_twin_hero.png)
-
-![Unity](https://img.shields.io/badge/Unity-6-black?logo=unity)
-![C#](https://img.shields.io/badge/C%23-239120?logo=c-sharp&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-6-222222?logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Prototype-success)
-![License](https://img.shields.io/badge/License-MIT-blue)
+![WebGL](https://img.shields.io/badge/WebGL-Interactive-0078D4)
+![Status](https://img.shields.io/badge/Status-Working_Prototype-20885E)
 
-The **Retail Digital Twin Platform** transforms operational retail information into an interactive three-dimensional representation of a real retail store.
+**[Explore the interactive store](https://diaziturbe.github.io/retail-digital-twin-platform/)** · [Watch the video walkthrough](https://www.youtube.com/watch?v=wC4Yr8rvEIE) · [Portfolio](https://impactomex.wixsite.com/eportfolio)
 
-Instead of relying on spreadsheets, merchandising directives, printed layouts, and product catalogues, the platform combines operational metadata with an immersive Unity environment that enables interactive exploration, product search, navigation, visualization, and operational decision support.
+Retail performance reports explain **what** is happening. A retail digital twin adds another dimension: **where** it is happening.
 
----
+This platform connects product information, merchandising zones and physical store layouts in a navigable 3D environment, giving retail teams a spatial reference for planning, communicating and executing merchandising decisions.
 
-# 🌐 Live Experience
+## Project snapshot
 
-### Live WebGL Application
+- **Environment:** Interactive digital replica of a real retail store at a specific point in time
+- **Scale:** 1,647 product-location records
+- **Capabilities:** SKU search, operational filters, zone highlighting and automated navigation
+- **Data pipeline:** Python-generated metadata, CSV integration and Unity visualization
+- **Deployment:** Browser-accessible Unity WebGL prototype
 
-https://diaziturbe.github.io/retail-digital-twin-platform/
+The current version represents a captured store layout, not a live inventory or sensor-synchronized system.
 
-### Project Walkthrough
+## The challenge
 
-[![Watch the Demonstration](assets/readme/video_cover.png)](https://www.youtube.com/watch?v=wC4Yr8rvEIE)
+Retail teams regularly rely on reports, floor plans, product catalogues and visual merchandising directives. These resources identify which products need attention, but often require considerable interpretation to understand where each product belongs, how displays relate to one another and what the intended customer-facing layout should look like.
 
-### Portfolio Case Study
+Communicating a merchandising change across departments can therefore be difficult, especially when multiple fixtures, product priorities and spatial constraints are involved.
 
-> *(Coming soon)*
+## The solution
 
----
+The Retail Digital Twin Platform brings operational information into the physical context of the store. A searchable product catalogue is connected to a three-dimensional representation of its fixtures, departments and display zones.
 
-# 📌 Project Snapshot
+Instead of interpreting a spreadsheet and a floor plan separately, teams can explore both within one interactive environment.
 
-- 🏬 Interactive digital replica of a real retail store
-- 📦 1,647 operational product-location records
-- ✅ Zero unresolved product mappings
-- 🔎 Instant SKU and metadata search
-- 🧭 Automatic navigation to products
-- 🎯 Interactive merchandising zone highlighting
-- 🐍 Python-powered metadata generation pipeline
-- 🎮 Unity WebGL deployment
+## From data to decisions
 
----
+A practical merchandising planning scenario illustrates the value:
 
-# Executive Summary
+1. **Identify priorities.** Use product search and filters to locate best sellers, exclusive products, promotional items or products relevant to a planned release.
+2. **Explore the floor.** Inspect existing fixtures, product adjacencies, merchandising zones and available context from different perspectives.
+3. **Review placement options.** Consider how proposed merchandising changes would fit with neighboring products, visibility and customer-facing presentation.
+4. **Communicate the plan.** Walk through the relevant zones and product locations to explain the intended sequence and placement to the team.
+5. **Support execution.** Use the digital environment as a reference for store familiarization, merchandising directives and layout discussions.
 
-Large retail stores manage thousands of products distributed across dozens of departments, fixtures, and merchandising zones.
+This is a decision-support workflow, not an automated layout optimizer. The current WebGL experience supports exploration and communication of a captured layout; revised layouts require updates to the underlying model and metadata.
 
-Although operational information already exists inside spreadsheets, product catalogues, and merchandising directives, these resources rarely communicate one essential component:
+## Explore the platform
 
-> **Space.**
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=wC4Yr8rvEIE">
+    <img src="assets/readme/hero_store_view.png" alt="Interactive retail store overview — click to watch the video walkthrough" width="650">
+  </a>
+</p>
 
-The Retail Digital Twin Platform transforms operational retail data into an interactive environment where merchandising information becomes spatially understandable.
+<p align="center">
+  <a href="https://diaziturbe.github.io/retail-digital-twin-platform/">Open the interactive WebGL experience</a> · <a href="https://www.youtube.com/watch?v=wC4Yr8rvEIE">Watch the walkthrough</a>
+</p>
 
-Instead of interpreting multiple disconnected documents, managers can explore the store virtually, locate products instantly, understand layouts, and visualize merchandising decisions in context.
+### Product search and operational filters
 
----
+Find a specific SKU or isolate groups of products by brand, department, gender, sport and merchandising attributes, including best sellers, sale and access products.
 
-# The Challenge
+<p align="center">
+  <img src="assets/readme/search_filters.png" alt="Product search and operational filters in the retail digital twin" width="650">
+</p>
 
-Retail operations depend on numerous disconnected information sources:
+### Smart navigation
 
-- Product catalogues
-- Merchandising directives
-- Floor plans
-- Product images
-- Store layouts
-- Operational spreadsheets
-- Staff experience
+Unity's NavMesh system guides users to selected product locations. Teams can also explore the store freely, following routes and demonstrating how departments and display areas connect.
 
-While these documents accurately describe products, they do not communicate the physical retail environment effectively.
+<p align="center">
+  <img src="assets/readme/navigation_demo.png" alt="Navigation path through the store to a selected product" width="650">
+</p>
 
-Understanding where products are located, how departments connect, or how merchandising changes impact the store often requires significant manual interpretation.
+### Product information in spatial context
 
----
+Product images and metadata connect individual merchandise records with their physical display locations. This allows users to inspect products without losing their surroundings.
 
-# The Solution
+<p align="center">
+  <img src="assets/readme/product_metadata.png" alt="Product metadata displayed within the 3D store environment" width="650">
+</p>
 
-The Retail Digital Twin Platform combines automated Python data engineering with an interactive Unity visualization layer.
+### Merchandising zone visualization
 
-Operational metadata is validated, transformed, and synchronized before being imported into Unity, where it becomes an intelligent three-dimensional representation of the store.
+Highlight display walls and zones to communicate the location and distribution of merchandise, supporting discussions about layout, branding and department organization.
 
-The result is a practical operational decision-support platform capable of improving planning, visualization, navigation, communication, and training.
+<p align="center">
+  <img src="assets/readme/zone_highlighting.png" alt="Merchandising zones highlighted across the store" width="650">
+</p>
 
----
+## System architecture
 
-# 🏗 System Architecture
+The platform combines a Python-based data preparation pipeline with a Unity environment. Product and location metadata are structured into CSV files and imported into the 3D model, where they support product discovery, filtering, visualization and navigation.
 
-The platform follows a five-layer architecture that transforms operational retail information into an interactive decision-support application.
+<p align="center">
+  <img src="assets/readme/system_architecture.png" alt="Digital twin system architecture from operational data through Python and Unity to the interactive WebGL experience" width="800">
+</p>
 
-![System Architecture](assets/readme/system_architecture.png)
+The separation of metadata from visualization provides a foundation for updating operational information without rebuilding every part of the store environment manually.
 
-### Layer 1 — Operational Retail Data
+## Engineering behind the platform
 
-- Store layouts
-- Product catalogue
-- Merchandising metadata
-- Product image library
+The project combines a modeled store layout, product-location mapping, data preparation and interactive development. The Unity authoring environment supports the construction and configuration of display zones and fixtures.
 
-### Layer 2 — Python Data Engineering Pipeline
-
-- Excel extraction
-- Data cleaning
-- Product validation
-- Metadata generation
-- CSV synchronization
-
-### Layer 3 — Unity Digital Twin Core
-
-- Interactive 3D environment
-- Metadata importer
-- Display zones
-- Product-location database
-- NavMesh navigation
-- WebGL deployment
-
-### Layer 4 — Interactive Capabilities
-
-- Product search
-- Operational filters
-- Automatic navigation
-- Zone highlighting
-- Camera presets
-
-### Layer 5 — Decision Support
-
-- Visual merchandising planning
-- Product location assistance
-- Store familiarization
-- Layout communication
-
----
-
-# 🎥 Live Demonstration
-
-Explore the interactive digital twin in action.
-
-[![Retail Digital Twin Demo](assets/readme/video_cover.png)](https://www.youtube.com/watch?v=wC4Yr8rvEIE)
-
----
-
-# Platform Walkthrough
-
-## Interactive Store Overview
-
-Explore the complete retail environment while preserving the real spatial relationships between departments, fixtures, and merchandising zones.
-
-![Store Overview](assets/readme/hero_store_view.png)
-
----
-
-## Product Search & Operational Filters
-
-Locate products instantly using operational filters including Brand, Department, Gender, Sport, Promotions, and Best Sellers.
-
-![Search Filters](assets/readme/search_filters.png)
-
----
-
-## Product Metadata
-
-Every displayed product is connected to operational metadata, allowing users to retrieve product information directly from the digital twin.
-
-- SKU
-- Brand
-- Department
-- Gender
-- Sport
-- Product image
-- Display location
-
-![Metadata](assets/readme/product_metadata.png)
-
----
-
-## Smart Navigation
-
-Navigate directly to any product location using Unity's NavMesh navigation system.
-
-![Navigation](assets/readme/navigation_demo.png)
-
----
-
-## Brand & Department Visualization
-
-Quickly isolate merchandising displays using operational filters.
-
-![Brand Filter](assets/readme/brand_filter.png)
-
----
-
-## Zone Highlighting
-
-Visualize merchandising zones and display walls interactively.
-
-![Zone Highlighting](assets/readme/zone_highlighting.png)
-
----
-
-# 🛠 Building the Digital Twin
-
-The interactive environment is generated through an automated pipeline that combines operational data with spatial configuration.
-
-## Display Zone Configuration
-
-Merchandising walls, display fixtures, and operational zones are spatially configured inside Unity before metadata is attached.
-
-![Display Zones](assets/readme/display_zone_editor.png)
-
----
-
-## Merchandising Layout Representation
-
-The virtual environment mirrors the physical retail layout, allowing future merchandising changes to be planned and communicated visually.
-
-![Fixture Layout](assets/readme/fixture_layout.png)
-
----
-
-## Unity Development Environment
-
-The project was developed entirely inside Unity using custom scripts, prefabs, metadata importers, and StreamingAssets synchronization.
-
-![Unity Development](assets/readme/unity_development.png)
-
----
-
-# Technology Stack
+<p align="center">
+  <img src="assets/readme/display_zone_editor.png" alt="Unity display zone editor used to configure merchandising zones" width="650">
+</p>
 
 | Layer | Technologies |
-|--------|--------------|
-| Visualization | Unity 6 |
-| Programming | C# |
-| Data Engineering | Python |
-| Metadata | CSV |
-| Navigation | Unity NavMesh |
-| UI | Unity UI Toolkit |
-| Deployment | Unity WebGL |
-| Version Control | Git & GitHub |
+| --- | --- |
+| Interactive 3D environment | Unity 6, C# |
+| Data preparation | Python, CSV |
+| Product discovery and visualization | Unity UI, metadata-driven filters |
+| Spatial navigation | Unity NavMesh |
+| Deployment | Unity WebGL, GitHub Pages |
 
----
+## Future opportunities
 
-# Repository Structure
+The current platform demonstrates the value of connecting product information with physical space. Adding further operational datasets could expand its analytical capabilities:
+
+| Opportunity | Potential decision-support application |
+| --- | --- |
+| Traffic and movement | Understand customer flow and relative exposure of merchandise zones |
+| Sales and merchandise value | Compare the distribution of product value, sales and sell-through across fixtures |
+| Color flow and visual balance | Evaluate merchandising composition across the floor |
+| Product affinity | Explore products frequently purchased together, such as footwear and socks, to inform adjacency decisions |
+| Layout scenarios | Compare alternative merchandising arrangements before physical implementation |
+| Live data and spatial integration | Explore inventory synchronization, Azure Digital Twins, GIS and multi-store environments |
+
+These are future opportunities, not functionality currently implemented in the public WebGL build.
+
+## Repository structure
+
+This repository contains the deployed WebGL application and visual documentation. It is not currently the complete editable Unity project.
 
 ```text
-📁 Assets
-├── 📁 Scenes
-├── 📁 Scripts
-├── 📁 Prefabs
-├── 📁 Materials
-├── 📁 Resources
-├── 📁 StreamingAssets
-└── 📁 UI
-
-📁 Python
-├── 📄 Metadata Generator
-├── 📄 CSV Builder
-└── 📄 Data Processing
-
-📁 Build
-
-📁 Documentation
+📁 Build/                  Compiled Unity WebGL application
+📁 StreamingAssets/        Runtime data and resources
+📁 TemplateData/           WebGL presentation assets
+📁 assets/
+   └── 📁 readme/          Documentation screenshots and diagrams
+📄 index.html              WebGL application entry point
+📄 README.md               Project documentation
 ```
 
----
+The platform's original Unity source is maintained separately from the deployed build.
 
-# Real-World Applications
+## Author
 
-Although initially developed as a retail proof-of-concept, the underlying architecture can support numerous operational scenarios.
+**Diego Díaz Iturbe**
 
-- Visual Merchandising Planning
-- Product Location Assistance
-- Interactive Store Familiarization
-- Layout Validation
-- Merchandising Communication
-- Operational Planning
-- Interactive Training
-- Multi-store Digital Twins
-- Future GIS Integration
-- Operational Analytics
+Business Transformation · Data & Analytics · Digital Innovation
 
----
-
-# Roadmap
-
-### Next Improvements
-
-- Improved navigation experience
-- Additional metadata panels
-- Better UI/UX
-- Performance optimization
-- Enhanced search capabilities
-
-### Long-Term Vision
-
-- Azure Digital Twins integration
-- ArcGIS integration
-- Multi-store environments
-- Live inventory synchronization
-- AI-assisted merchandising recommendations
-- Space optimization analytics
-- Operational dashboards
-- Customer movement visualization
-
----
-
-# About the Author
-
-**Diego Ernesto Díaz Iturbe**
-
-Data Analytics • Retail Operations • Automation • Interactive Visualization
-
-This project demonstrates how operational data, software engineering, and interactive visualization can be combined to create practical decision-support tools for real-world retail environments.
-
----
-
-## Portfolio
-
-https://impactomex.wixsite.com/eportfolio
-
-## LinkedIn
-
-https://linkedin.com/in/diegodiaziturbe
+[Portfolio](https://impactomex.wixsite.com/eportfolio) · [LinkedIn](https://www.linkedin.com/in/diaziturbe/)
